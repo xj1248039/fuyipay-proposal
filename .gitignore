@@ -1,0 +1,9 @@
+.agents/
+.codex/
+.venv/
+__pycache__/
+*.py[cod]
+_proposal_render/
+~$*.doc*
+Thumbs.db
+.DS_Store
